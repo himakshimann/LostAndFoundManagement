@@ -2,7 +2,8 @@
 
 ## 📌 Description
 
-This is a **Java console-based application** designed to manage lost and found items within a university environment. The system allows users to report lost or found items, search items, and request claims, while admins manage approvals and user accounts.
+This is a Java-based application built to handle lost and found items within a university. It lets users report and search for items, as well as submit claim requests, while administrators oversee approvals and manage user accounts.
+
 
 ---
 
@@ -36,48 +37,6 @@ This is a **Java console-based application** designed to manage lost and found i
 
 ---
 
-## 📂 Project Structure
-
-```
-src/
- ├── Main.java
- ├── models/
- ├── services/
- ├── utils/
- └── data/
-```
-
----
-
-## ▶️ How to Run
-
-### ✅ Prerequisites
-
-* Java JDK 8 or higher
-* IntelliJ IDEA / VS Code / any Java IDE
-
-### 🔧 Steps
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/lensen-degife/LostAndFoundManagmentSystem.git
-   ```
-
-2. Navigate to the project folder:
-
-   ```bash
-   cd LostAndFoundManagmentSystem
-   ```
-
-3. Open in your IDE
-
-4. Run the program:
-
-   * Open `Main.java`
-   * Click **Run**
-
----
 
 ## 💾 Data Storage
 
@@ -95,32 +54,8 @@ src/
 
 ---
 
-## 🔐 Default Admin (if implemented)
+## AUTHORS
+* Himakshi Mann
+* Chhavi Sukanya
+* Anupriya 
 
-```
-Username: admin
-Password: admin
-```
-
----
-
-## 🧪 Future Improvements
-
-* GUI version (JavaFX / Swing)
-* Database integration (MySQL)
-* Email notifications
-* Image upload for items
-
----
-
-## 👨‍💻 Author
-
-**Lensen Degife**
-
-* GitHub: [https://github.com/lensen-degife](https://github.com/lensen-degife)
-
----
-
-## 📜 License
-
-This project is open-source and available under the MIT License.
